@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solace Studio — Minimal Clothing</title>
+    <meta
+      name="description"
+      content="Solace Studio — a minimal clothing label focused on clean lines, quiet colors, and effortless comfort."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header float-soft">
+      <div class="header-inner">
+        <div class="brand-lockup">
+          <div class="brand-mark">S</div>
+          <div class="brand-text">
+            <span class="brand-name">Solace Studio</span>
+            <span class="brand-tagline">Quietly considered clothing</span>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#pieces">New in</a>
+          <a href="#pieces">Women</a>
+          <a href="#pieces">Men</a>
+          <a href="#pieces">Accessories</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero float-soft">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">New Drop · SS26</p>
+            <h1>Soft essentials in warm neutrals.</h1>
+            <p class="hero-sub">
+              Shirts, trousers and layers to wear on repeat. Easy fits, quiet
+              colors, nothing loud.
+            </p>
+            <div class="hero-actions">
+              <a href="#pieces" class="btn-primary">Shop the capsule</a>
+              <button class="ghost-link" type="button">New arrivals</button>
+            </div>
+          </div>
+          <div class="hero-media float-soft-delayed">
+            <figure class="hero-product-shot">
+              <img
+                src="https://images.pexels.com/photos/7691089/pexels-photo-7691089.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Model wearing a relaxed, minimal outfit in warm neutral tones"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="pieces" class="grid float-soft">
+        <div class="grid-inner">
+          <header class="grid-header">
+            <p class="eyebrow">Featured</p>
+            <h2>Capsule highlights</h2>
+          </header>
+          <div class="category-bar">
+            <button type="button" class="category-pill is-active" data-filter="all">
+              All
+            </button>
+            <button type="button" class="category-pill" data-filter="shirts">
+              Shirts
+            </button>
+            <button type="button" class="category-pill" data-filter="trousers">
+              Trousers
+            </button>
+            <button type="button" class="category-pill" data-filter="outerwear">
+              Outerwear
+            </button>
+            <button type="button" class="category-pill" data-filter="accessories">
+              Accessories
+            </button>
+          </div>
+
+          <div class="grid-cards">
+            <article class="card" data-category="shirts">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/994523/pexels-photo-994523.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Minimal button-up shirt on a hanger"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">01 · Shirt</div>
+                <h3>Field Shirt</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Sand / Ink</span>
+                <span class="price">$120</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="trousers">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/7691072/pexels-photo-7691072.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Relaxed fit trousers in neutral tones"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">02 · Trouser</div>
+                <h3>Studio Trouser</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Ink / Olive</span>
+                <span class="price">$145</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="outerwear">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/7671165/pexels-photo-7671165.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Chore jacket in muted green on a hanger"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">03 · Jacket</div>
+                <h3>Everyday Jacket</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Olive / Clay</span>
+                <span class="price">$190</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="accessories">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/6311576/pexels-photo-6311576.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Minimal canvas tote bag in neutral tones"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">04 · Carry</div>
+                <h3>Carry Tote</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Soft / Ink</span>
+                <span class="price">$89</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="outerwear">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/3738081/pexels-photo-3738081.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Neutral knit sweater folded on a chair"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">05 · Knit</div>
+                <h3>Soft Crew</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Oat / Ink</span>
+                <span class="price">$130</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="outerwear">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/6311600/pexels-photo-6311600.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Model wearing relaxed neutral hoodie"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">06 · Hoodie</div>
+                <h3>Studio Hoodie</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Soft / Sand</span>
+                <span class="price">$110</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="trousers">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/6311575/pexels-photo-6311575.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Wide leg jeans in a soft blue tone"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">07 · Denim</div>
+                <h3>Wide Leg Jean</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Soft Blue</span>
+                <span class="price">$150</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+            <article class="card" data-category="outerwear">
+              <div class="card-media">
+                <img
+                  src="https://images.pexels.com/photos/6311587/pexels-photo-6311587.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Minimal column dress in a warm tone"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-header">
+                <div class="card-tag">08 · Dress</div>
+                <h3>Column Dress</h3>
+              </div>
+              <div class="card-meta-row">
+                <span class="pill">Clay / Soft</span>
+                <span class="price">$180</span>
+              </div>
+              <button class="card-cta" type="button">Join waitlist</button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer float-soft">
+      <div class="footer-inner">
+        <span class="footer-brand">Solace Studio</span>
+        <span class="footer-note">Free delivery over $150 · Easy 30-day returns</span>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
